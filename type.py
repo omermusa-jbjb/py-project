@@ -1,0 +1,10 @@
+#............
+#type
+print(type(100))
+print(type(5.6))
+print(type("hello"))
+print(type([1,2,3]))
+print(type((1,2,3)))
+print(type({"one":2,"two":2}))
+print(type(2==2))
+print(2==3)
